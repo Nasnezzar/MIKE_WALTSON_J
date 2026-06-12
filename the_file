@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>SUBJECT FILE: MIKE WALTSON J</title>
+<style>
+    body {
+        background-color: #000000;
+        color: #e0e0e0;
+        font-family: "Courier New", monospace;
+        margin: 40px;
+        line-height: 1.6;
+        font-size: 17px;
+    }
+    .header {
+        border-bottom: 1px solid #444;
+        padding-bottom: 10px;
+        margin-bottom: 25px;
+    }
+    .label {
+        color: #888;
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+    h1 {
+        font-size: 24px;
+        margin: 5px 0;
+    }
+    h2 {
+        font-size: 16px;
+        margin-top: 30px;
+        text-transform: uppercase;
+    }
+    .red {
+        color: #ff3b3b;
+        font-weight: bold;
+    }
+    .redacted {
+        background-color: #e0e0e0;
+        color: #000;
+        padding: 0 4px;
+    }
+</style>
+</head>
+<body>
+
+<div class="header">
+    <div class="label">INTERNAL USE ONLY // DO NOT DISTRIBUTE</div>
+    <h1>SUBJECT FILE: MIKE WALTSON J</h1>
+    <div class="label">REF: MWJ‑013 // LAST UPDATED: 2013‑06‑07</div>
+</div>
+
+<h2>IDENTITY</h2>
+<p><b>Name:</b> Mike Waltson J</p>
+<p><b>Position:</b> Systems Assistant (2007–2011)</p>
+<p><b>Status:</b> <span class="red">UNACCOUNTED FOR</span></p>
+<p><b>Last Known Location:</b> <span class="redacted">[REDACTED]</span></p>
+
+<h2>BACKGROUND</h2>
+<p>
+Mike Waltson J joined the company during its early developmental years. His role was 
+administrative: archiving old builds, testing internal tools, and maintaining prototypes 
+that most staff had forgotten existed. He was quiet, reliable, and rarely drew attention 
+to himself.
+</p>
+
+<p>
+Despite his unassuming position, Mike possessed an unusual talent. He could observe 
+player behavior and predict outcomes with uncanny accuracy. He understood patterns in 
+a way that no one else on the team could explain.
+</p>
+
+<h2>THE BLUEPRINT INITIATIVE</h2>
+<p>
+In 2009, long before modern AI, the company began experimenting with a process called 
+<b>behavioral blueprinting</b>. The goal was to record a human’s actions and compress 
+them into a reusable pattern for NPC behavior.
+</p>
+
+<p>
+Mike became the primary test subject. Developers recorded his movements, pauses, 
+habits, and reactions. The first blueprint created from his data was labeled:
+</p>
+
+<p><b>MWJ‑01</b></p>
+
+<p>
+Initially, the blueprint behaved as expected. Over time, however, it began to deviate 
+from its recordings. It moved independently, appeared in environments where it was 
+not loaded, and demonstrated behavior that was never programmed.
+</p>
+
+<h2>PROJECT TERMINATION</h2>
+<p>
+Attempts to reset or delete MWJ‑01 were unsuccessful. The blueprint resisted 
+modification and reappeared in archived builds even after removal. Mike was eventually 
+removed from the project. He did not protest the decision.
+</p>
+
+<p>
+Weeks later, he stopped reporting to work. HR marked him as resigned, though no 
+personal belongings were collected from his desk. His project binder — containing 
+handwritten notes and early blueprint sketches — was also missing.
+</p>
+
+<h2>POST‑PROJECT ANOMALIES</h2>
+<p>
+The blueprint initiative was discontinued, and all related materials were scheduled 
+for destruction. However, traces of MWJ‑01 persisted in older systems. Testers working 
+with outdated software reported encountering a simple humanoid figure labeled 
+<b>"mike"</b> in abandoned environments.
+</p>
+
+<p>
+The figure did not behave like a standard NPC. It did not follow scripts or match 
+any known assets. It appeared quietly, without prompt, as if lingering from a project 
+that had never fully ended.
+</p>
+
+<h2>THEORY</h2>
+<p>
+Some internal analysts believe the blueprint did not merely record Mike’s actions. 
+It may have captured aspects of his mental state — his exhaustion, his frustration, 
+and his sense of being overlooked.
+</p>
+
+<p>
+These impressions, once encoded into the blueprint, may have persisted long after 
+the original project was shut down.
+</p>
+
+<h2>CURRENT STATUS</h2>
+<p>
+No verified records of Mike Waltson J exist after 2011. His disappearance remains 
+unexplained. The MWJ‑01 blueprint continues to manifest in legacy environments, 
+suggesting that remnants of the project remain embedded in older file structures.
+</p>
+
+</body>
+</html>
